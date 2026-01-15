@@ -1,7 +1,5 @@
-import { useState } from "react";
 import { View } from "react-native";
 import { Bed, Clock, Coffee, User } from "lucide-react-native";
-import Animated, { FadeInDown, FadeOutUp } from "react-native-reanimated";
 import * as Haptics from "expo-haptics";
 import { SquishyButton } from "../ui/SquishyButton";
 
@@ -23,7 +21,7 @@ import { useUserDefaults } from "@/hooks/context-hooks/useUserDefaults";
 import { generateMockData, resetData } from "@/lib/dev-utils";
 import { IUserContext } from "@/types/settings.types";
 
-const DEV = false;
+const DEV = true;
 
 export const SettingsPage = ({ onSave }: { onSave?: () => void }) => {
   // --- Hooks ---
