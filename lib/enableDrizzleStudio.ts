@@ -1,11 +1,12 @@
+import { expo_db } from "@/db/client";
 export function enableDrizzleStudio() {
   if (!__DEV__) return;
 
   try {
     // Dynamic require so it's never needed in production builds
     const mod = require("expo-drizzle-studio-plugin");
-    mod.useDrizzleStudio?.(/* your args */);
+    mod.useDrizzleStudio?.(expo_db);
   } catch {
-    // plugin not installed -> ignore
+    console.log("Nothing, is happening is here");
   }
 }

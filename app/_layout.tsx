@@ -8,7 +8,7 @@ import { useFonts } from "expo-font";
 
 import "../global.css";
 import { CustomText } from "@/components/custom";
-import { db, expo_db } from "../db/client";
+import { db } from "../db/client";
 import migrations from "@/drizzle/migrations";
 import { enableDrizzleStudio } from "@/lib/enableDrizzleStudio";
 
