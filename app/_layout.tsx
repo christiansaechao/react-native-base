@@ -10,6 +10,7 @@ import "../global.css";
 import { CustomText } from "@/components/custom";
 import { db, expo_db } from "../db/client";
 import migrations from "@/drizzle/migrations";
+import { enableDrizzleStudio } from "@/lib/enableDrizzleStudio";
 
 // ✅ keep splash up until we say so
 SplashScreen.preventAutoHideAsync().catch(() => {});
@@ -36,11 +37,7 @@ export default function RootLayout() {
   }, [appReady]);
 
   // --- Debugging (dev only) ---
-
-  if (__DEV__) {
-    require("expo-drizzle-studio-plugin").useDrizzleStudio(expo_db);
-  }
-
+  enableDrizzleStudio();
   // --- Render ---
 
   if (error) {
