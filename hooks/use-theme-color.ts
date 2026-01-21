@@ -4,7 +4,7 @@
  */
 
 import { COLORS } from "../constants/theme";
-import { useTheme } from "../hooks/context-hooks/useTheme";
+import { useTheme } from "./context-hooks/useTheme";
 
 export function useThemeColor(
   props: { light?: string; dark?: string },

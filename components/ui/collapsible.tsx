@@ -1,8 +1,8 @@
 import { PropsWithChildren, useState } from "react";
 import { StyleSheet, TouchableOpacity, View } from "react-native";
 
-import { CustomText as ThemedText } from "../../components/custom";
-import { IconSymbol } from "../../components/ui/icon-symbol";
+import { CustomText as ThemedText } from "../custom";
+import { IconSymbol } from "./icon-symbol";
 import { COLORS } from "../../constants/theme";
 import { useColorScheme } from "../../hooks/use-color-scheme";
 
